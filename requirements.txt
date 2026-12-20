@@ -1,0 +1,6 @@
+streamlit
+pdfplumber
+langchain-text-splitters
+chromadb
+google-genai
+python-dotenv
